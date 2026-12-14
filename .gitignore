@@ -1,0 +1,43 @@
+# Go build & test artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.txt
+coverage.html
+
+# Local compiled binaries for repo modules
+/greetings/greetings
+/hello/hello
+/workspace/hello/hello
+
+# Common build / dependency directories
+bin/
+dist/
+vendor/
+
+# Go workspace sum (optional local cache; workspace/go.work is tracked)
+go.work.sum
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# IDE / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
